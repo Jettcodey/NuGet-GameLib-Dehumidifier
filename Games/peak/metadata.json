@@ -21,11 +21,7 @@
       "XblPCSandbox.dll",
       "Accessibility.dll"
     ],
-    "assembliesToPublicise": [
-      "Assembly-CSharp.dll",
-      "Assembly-CSharp-firstpass.dll",
-      "Zorro.*.dll"
-    ],
+    "assembliesToPublicise": [],
     "isIL2Cpp": false
   },
   "nuget": {
