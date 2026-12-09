@@ -1,0 +1,36 @@
+{
+  "steam": {
+    "appId": 3527290,
+    "gameDistDepots": [
+      {
+        "depotId": 3527291,
+        "distributionName": "Windows",
+        "isDefault": true
+      }
+    ]
+  },
+  "processSettings": {
+    "excludeAssemblies": [
+      "Mono*.dll",
+      "netstandard.dll",
+      "System*.dll",
+      "mscorlib.dll",
+      "Unity.Services.*.dll",
+      "Unity.Microsoft.GDK*.dll",
+      "Unity.RenderPipeline*.dll",
+      "XblPCSandbox.dll",
+      "Accessibility.dll"
+    ],
+    "assembliesToPublicise": [
+      "Assembly-CSharp.dll",
+      "Assembly-CSharp-firstpass.dll",
+      "Zorro.*.dll"
+    ],
+    "isIL2Cpp": false
+  },
+  "nuget": {
+    "name": "PEAK.Modding.GameLibs.Steam",
+    "description": "Stripped and publicised game libraries for modding PEAK",
+    "authors": ["Jettcodey"]
+  }
+}

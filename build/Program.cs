@@ -818,7 +818,7 @@ public sealed class MakePackagesTask : AsyncFrostingTaskBase<BuildContext>
         {
             Id = id,
             Version = new NuGetVersion($"{context.TargetVersion.GameVersion}-{BuildContext.DehumidifierVersionDiscriminatorPrefix}.{nextRevision}"),
-            Authors =  context.GameMetadata.NuGet.Authors ?? ["REPOModding"],
+            Authors =  context.GameMetadata.NuGet.Authors ?? ["Jettcodey"],
             Description = context.GameMetadata.NuGet.Description 
                           + "\n\nGenerated and managed by GameLib Dehumidifier.",
             DependencyGroups = context.TargetVersion.FrameworkTargets.Select(
@@ -832,7 +832,7 @@ public sealed class MakePackagesTask : AsyncFrostingTaskBase<BuildContext>
             )
         };
         
-        metadata.SetProjectUrl("https://github.com/REPOModding/NuGet-GameLib-Dehumidifier");
+        metadata.SetProjectUrl("https://github.com/Jettcodey/NuGet-GameLib-Dehumidifier");
 
         ManifestFile[] files = [
             new()

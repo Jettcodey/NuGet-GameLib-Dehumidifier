@@ -8,7 +8,7 @@ An automated utility that maintains 'GameLibs' packages for Steam games.
 ## About the Project
 
 > [!NOTE]
-> This fork is maintained by the [REPOModding](https://github.com/REPOModding) GitHub org and only publishes [R.E.P.O.Modding.GameLibs.Steam](https://www.nuget.org/packages/R.E.P.O.Modding.GameLibs.Steam) for R.E.P.O.
+> This fork is maintained Independently by me, and publishes multiple GameLibs for Communities of Interest to me.
 > The original project is [Lordfirespeed/NuGet-GameLib-Dehumidifier](https://github.com/Lordfirespeed/NuGet-GameLib-Dehumidifier).
 
 ### What the heck is a 'GameLibs' package?
