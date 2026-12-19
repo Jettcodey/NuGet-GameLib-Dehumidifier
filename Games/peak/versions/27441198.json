@@ -1,0 +1,26 @@
+{
+  "buildId": 27441198,
+  "timeUpdated": 1797602338,
+  "gameVersion": "",
+  "depots": [
+    {
+      "depotId": 3527291,
+      "manifestId": 3540734210159906971
+    }
+  ],
+  "frameworkTargets": [
+    {
+      "tfm": "netstandard2.1",
+      "dependencies": [
+        {
+          "name": "UnityEngine.Modules",
+          "version": "6000.3.15"
+        },
+        {
+          "name": "Newtonsoft.JSON",
+          "version": "13.0.3"
+        }
+      ]
+    }
+  ]
+}
